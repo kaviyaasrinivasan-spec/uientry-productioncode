@@ -1,0 +1,13 @@
+cron_run.log
+logs/
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+venv/
+ENV/
+*.csv
+main.lock
+screenshots/
+Data Entry Log/
